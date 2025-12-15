@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Lingkungan Alam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkLogin()">
+
+<nav>
+    <h2>Lingkungan Alam</h2>
+    <button onclick="logout()">Logout</button>
+</nav>
+
+<header class="hero">
+    <h1>Jaga Lingkungan Alam Kita</h1>
+    <p>Alam adalah sumber kehidupan yang harus kita lindungi</p>
+</header>
+
+<section class="content">
+    <div class="card">
+        <h3>Hutan</h3>
+        <p>Hutan menjaga keseimbangan ekosistem dan udara bersih.</p>
+    </div>
+
+    <div class="card">
+        <h3>Laut</h3>
+        <p>Laut menyediakan sumber pangan dan menjaga iklim.</p>
+    </div>
+
+    <div class="card">
+        <h3>Lingkungan Bersih</h3>
+        <p>Lingkungan bersih menciptakan kehidupan yang sehat.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Peduli Lingkungan</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
